@@ -948,3 +948,6 @@ __marimo__/
 /.work/product-development/v2-feedback/slide-order.json
 /.work/product-development/v2-feedback/validation.json
 /.work/product-development/v2-feedback/validation-r2.json
+
+.codex*
+.chart*
