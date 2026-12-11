@@ -8,4 +8,6 @@ Treatment converted at 15.53% versus 10.53% for control, a +5.01 percentage poin
 
 ## Re-run
 
-Open `analyze_ab_test_results_project.ipynb` with Jupyter from this folder. It reads `ab_data.csv` beside the notebook.
+Open `analyze_ab_test_results_project.ipynb` with Jupyter from this folder with pandas, NumPy, Matplotlib, SciPy and statsmodels installed. It reads `ab_data.csv` beside the notebook.
+
+The exploratory logistic regression found no clear evidence that the treatment odds ratio varies by country (interaction p = 0.5554).
